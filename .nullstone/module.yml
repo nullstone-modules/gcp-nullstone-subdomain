@@ -1,0 +1,14 @@
+org_name: nullstone
+name: gcp-nullstone-subdomain
+friendly_name: Nullstone Subdomain
+description: Create a subdomain using .nullstone.app domain
+category: subdomain
+subcategory: ""
+provider_types:
+    - gcp
+platform: cloud-dns
+subplatform: ""
+type: ""
+appCategories: []
+is_public: true
+tool_name: ""
